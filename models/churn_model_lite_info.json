@@ -1,0 +1,24 @@
+{
+  "features": [
+    "Contract_One year",
+    "Contract_Two year",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "PaymentMethod_Credit card (automatic)",
+    "PaymentMethod_Electronic check",
+    "PaymentMethod_Mailed check",
+    "TechSupport_No internet service",
+    "TechSupport_Yes",
+    "OnlineSecurity_No internet service",
+    "OnlineSecurity_Yes",
+    "tenure",
+    "MonthlyCharges"
+  ],
+  "metrics": {
+    "Accuracy": 0.7324343506032647,
+    "Precision": 0.49744463373083475,
+    "Recall": 0.7807486631016043,
+    "F1": 0.6077003121748179,
+    "AUC": 0.834600480508409
+  }
+}
